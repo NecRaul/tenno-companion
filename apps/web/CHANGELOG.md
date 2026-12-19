@@ -1,5 +1,12 @@
 # tenno-companion
 
+## 0.5.4
+
+### Patch Changes
+
+- Updated dependencies
+  - @tenno-companion/core@0.3.4
+
 ## 0.5.3
 
 ### Patch Changes
